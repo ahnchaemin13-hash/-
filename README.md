@@ -1,0 +1,1 @@
+The burn.py is a stress test code that applies load to your cpu. works both on amd and intel and maybe works on arm cpus.
